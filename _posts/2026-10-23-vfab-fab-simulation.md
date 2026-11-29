@@ -6,7 +6,7 @@ tags: [simpy, discrete-event-simulation, smt2020, pyscfabsim, semiconductor, dis
 math: true
 image:
   path: /assets/img/posts/vfab-fab-simulation/thumb-poster.jpg
-  alt: 반도체 팹과 사출성형 공장, CNC 가공장의 데이터를 모듈 여섯 개로 분석하는 VFAB 소개 애니메이션
+  alt: 반도체 팹 단면 위로 앰버 화살표 하나가 이상감지 방에서 시뮬레이션 홀로 넘어가는 VFAB 소개 애니메이션
 ---
 
 반도체 팹 테스트베드 SMT2020을 읽어 들이는 파서와 재진입·배치·셋업·PM·고장을 돌리는 이산사건 시뮬레이터를 SimPy 위에 직접 짰다. 기준 시뮬레이터 PySCFabSim과는 입력을 칸 단위로, 출력을 실행 단위로 대조했고, 그다음에 디스패칭 규칙과 장비 정지가 어떤 효과를 내는지 쟀다.
@@ -22,7 +22,7 @@ image:
 | 이 엔진 위에 더한 것 | 실행 결과를 3D 팹으로 재생하는 팹 투어([두 번째 글](/posts/vfab-fab-tour/)), CMP와 막 계측의 처리 기록 위에서 컨트롤러를 비교한 R2R([세 번째 글](/posts/vfab-synthetic-fill/)) |
 | 검증 | pytest 1,738개 중 1,709개 통과(나머지 29개는 Streamlit 앱 테스트로, 개발 PC의 소켓 오류 때문에 시작하지 못함), ruff·mypy 0건 (2026-11-29 기준) |
 
-{% include embed/video.html src='/assets/img/posts/vfab-fab-simulation/intro.mp4' poster='/assets/img/posts/vfab-fab-simulation/intro-poster.jpg' title='VFAB 소개: 모듈 여섯 개와 단 하나의 다리, 하나의 분석 시스템' %}
+{% include embed/video.html src='/assets/img/posts/vfab-fab-simulation/intro.mp4' poster='/assets/img/posts/vfab-fab-simulation/intro-poster.jpg' title='VFAB 소개: 모듈 여섯 개와 단 하나의 다리, 합성 데이터로 채운 빈칸, 하나의 분석 시스템' %}
 
 ## 1. 무엇을 시뮬레이션하고 무엇을 안 했나
 
