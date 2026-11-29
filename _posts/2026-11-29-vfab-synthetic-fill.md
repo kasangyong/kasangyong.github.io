@@ -4,7 +4,7 @@ date: 2026-11-29 12:00:00 +0900
 categories: [AI, Computer Vision]
 tags: [blender, synthetic-data, wafer-alignment, camera-calibration, opencv, r2r, apc, ewma, adc, defect-classification, semiconductor]
 image:
-  path: /assets/img/posts/vfab-synthetic-fill/thumb-poster.jpg
+  path: /assets/img/posts/vfab-synthetic-fill/cover.jpg
   alt: 왼쪽은 정렬 카메라가 웨이퍼 가장자리 원과 노치를 찾은 화면, 오른쪽은 결함 근접 영상을 밝은 시야, 어두운 시야, 차영상으로 나란히 놓은 격자
 ---
 
