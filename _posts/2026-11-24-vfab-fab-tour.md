@@ -264,3 +264,5 @@ MSAA를 4에서 2로 낮추는 것도 1.5배 조건에서 번갈아 재 봤다. 
 - Chrome과 Edge(Windows)에서만 확인했다. Firefox와 Safari는 확인하지 않았다
 - 노트북에서 Chrome과 Edge는 외장 GPU 대신 내장 GPU를 골랐다. 외장 GPU로 강제해도(`--force_high_performance_gpu`) 무거운 장면은 34~40fps로 크게 다르지 않았다(7절)
 - 웹 화면은 데스크톱과 완전히 같지 않다. 3D는 AO 방식이, HUD는 반투명 패널의 섞는 방식이 달라 평균 1~3/255 정도 차이가 남는다
+
+이 뒤에 공개 데이터가 없던 웨이퍼 정렬, R2R, 결함 분류를 합성 장비와 합성 두께로 채운 이야기는 [다음 글](/posts/vfab-synthetic-fill/)에 있다.
