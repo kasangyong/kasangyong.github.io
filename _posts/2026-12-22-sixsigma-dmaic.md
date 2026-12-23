@@ -19,6 +19,7 @@ image:
 | 기준선 → 목표 | 1.62% → 1.48% |
 | 저장소 | [kasangyong/sixsigma-dmaic](https://github.com/kasangyong/sixsigma-dmaic) |
 | 대시보드 | [DMAIC 단계별 분석 대시보드](https://kasangyong.github.io/sixsigma-dmaic/) |
+| 보고서 | [8D 보고서](https://kasangyong.github.io/sixsigma-dmaic/8d.html) · [DMAIC 최종 보고서](https://kasangyong.github.io/sixsigma-dmaic/report.html) |
 
 {% include embed/video.html src='/assets/img/posts/sixsigma-dmaic/intro.mp4' poster='/assets/img/posts/sixsigma-dmaic/intro-poster.jpg' title='sixsigma-dmaic 소개: 정제 한 알에서 관리도까지' %}
 
@@ -92,7 +93,7 @@ image:
 
 ![관리 계획 기준 I-MR 관리도](/assets/img/posts/sixsigma-dmaic/mtb_10_imr_control_20mg.png)
 
-관리 계획에는 이상 대응 절차(OCAP), 수율 대조 규칙, 분기 효과 재추정, 연간 한계 재설정을 넣었다. 수율 대조 규칙은 손실이 가장 컸던 배치 82를 8D로 조사하다 나왔다. 원인은 공정이 아니라 수율 기록 불일치였다.
+관리 계획에는 이상 대응 절차(OCAP), 수율 대조 규칙, 분기 효과 재추정, 연간 한계 재설정을 넣었다. 수율 대조 규칙은 손실이 가장 컸던 배치 82를 8D로 조사하다 나왔다. 기록 수율이 타정기 계수기 수율보다 8%p 낮았는데, 기록 오류인지 실제 손실인지는 데이터로 가리지 못했다(발생 원인 미확정).
 
 ## 6. 잠가 둔 384배치를 한 번 열다
 
@@ -126,6 +127,6 @@ H2가 판정 불가인 이유는 단순하다. 홀드아웃 기간에 공장이 
 - **효과는 작았다.** 공장이 이미 규칙을 거의 지키고 있었다. 실제로 손실을 내리려면 시동 폐기 자체와 정체를 모르는 미계측 손실을 다뤄야 한다.
 - **관찰 데이터의 한계.** 조건을 바꿔 볼 수 없으니 대조군이 사라지면 효과를 검증할 수 없다. 검정력 분석은 "검증"이 아니라 "다음에 무엇을 할지" 정하는 데 썼다.
 
-분석 코드, 단계별 문서, 최종 보고서는 [저장소](https://github.com/kasangyong/sixsigma-dmaic)에 있다. 단계별 결과를 함량별로 걸러 보려면 [분석 대시보드](https://kasangyong.github.io/sixsigma-dmaic/)를 열면 된다.
+분석 코드, 단계별 문서, 최종 보고서는 [저장소](https://github.com/kasangyong/sixsigma-dmaic)에 있다. 단계별 결과를 함량별로 걸러 보려면 [분석 대시보드](https://kasangyong.github.io/sixsigma-dmaic/)를 열면 된다. 과제 전체를 8D 양식으로 정리한 [8D 보고서](https://kasangyong.github.io/sixsigma-dmaic/8d.html)와 [DMAIC 최종 보고서](https://kasangyong.github.io/sixsigma-dmaic/report.html)도 있다.
 
 > 데이터 출처: Žagar J., Mihelič J. "Big data collection in pharmaceutical manufacturing and its use for product quality predictions." *Scientific Data* 9, 99 (2022). [doi:10.1038/s41597-022-01203-x](https://doi.org/10.1038/s41597-022-01203-x). 원자료는 저장소와 이 글에 포함하지 않았다.
