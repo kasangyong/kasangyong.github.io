@@ -4,8 +4,8 @@ date: 2026-12-24 09:00:00 +0900
 categories: [Data, Quality]
 tags: [six-sigma, msa, gage-rr, anova, nested-design, measurement-uncertainty, icc, minitab, aiag, streamlit]
 image:
-  path: /assets/img/posts/gage-rr/thumb.jpg
-  alt: Gage R&R 대시보드의 판정 띠와 변동 성분 그래프
+  path: /assets/img/posts/gage-rr/thumb-poster.jpg
+  alt: 웨이퍼 프로브와 초음파 캘리퍼스가 같은 대상을 거듭 재며 값이 흔들리는 Gage R&R 소개 애니메이션
 ---
 
 앞선 두 과제([6시그마 DMAIC](/posts/sixsigma-dmaic/), [사출 성형 DOE](/posts/injection-molding-doe/))에는 빈칸이 하나 있었다. 같은 부품을 여러 번 잰 원자료가 없어서 측정 시스템 분석(MSA)을 못 했다. 측정값이 흔들릴 때 그게 공정 때문인지 자 때문인지 모른 채 개선을 논한 셈이다.
@@ -20,6 +20,8 @@ image:
 | 판정 기준 | AIAG MSA 4판 관행. %연구 변동 10% 미만 양호, 10~30% 조건부, 30% 초과 부적합, 구별 범주 수 5 이상 |
 | 저장소 | [kasangyong/gage-rr-msa](https://github.com/kasangyong/gage-rr-msa) |
 | 대시보드 | [Gage R&R 대시보드](https://gage-rr-msa-ka.streamlit.app) |
+
+{% include embed/video.html src='/assets/img/posts/gage-rr/intro.mp4' poster='/assets/img/posts/gage-rr/intro-poster.jpg' title='Gage R&R 소개: 같은 것을 재도 다른 값, 그 흔들림을 날·달·사람별로 나누기까지' %}
 
 ## 1. Define: 무엇을 판정하나
 
