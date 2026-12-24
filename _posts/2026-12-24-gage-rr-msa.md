@@ -5,10 +5,10 @@ categories: [Data, Quality]
 tags: [six-sigma, msa, gage-rr, anova, nested-design, measurement-uncertainty, icc, minitab, aiag, streamlit]
 image:
   path: /assets/img/posts/gage-rr/thumb-poster.jpg
-  alt: 웨이퍼 프로브와 초음파 캘리퍼스가 같은 대상을 거듭 재며 값이 흔들리는 Gage R&R 소개 애니메이션
+  alt: 웨이퍼 프로브와 초음파 캘리퍼스가 같은 대상을 거듭 재며 값이 달라지는 Gage R&R 소개 애니메이션
 ---
 
-앞선 두 과제([6시그마 DMAIC](/posts/sixsigma-dmaic/), [사출 성형 DOE](/posts/injection-molding-doe/))에는 빈칸이 하나 있었다. 같은 부품을 여러 번 잰 원자료가 없어서 측정 시스템 분석(MSA)을 못 했다. 측정값이 흔들릴 때 그게 공정 때문인지 자 때문인지 모른 채 개선을 논한 셈이다.
+앞선 두 과제([6시그마 DMAIC](/posts/sixsigma-dmaic/), [사출 성형 DOE](/posts/injection-molding-doe/))에는 빈칸이 하나 있었다. 같은 부품을 여러 번 잰 원자료가 없어서 측정 시스템 분석(MSA)을 못 했다. 측정값에 산포가 있을 때 그게 공정 때문인지 측정 시스템 때문인지 모른 채 개선을 논한 셈이다.
 
 이번에는 MSA만 따로 떼어 했다. 공개된 실측 데이터 두 개를 골랐다. 하나는 NIST가 정답까지 공개한 저항률 프로브 연구이고, 다른 하나는 측정자 3명이 초음파 영상을 3번씩 읽은 논문 데이터다. 계산은 Python으로 직접 짰고, 공개된 출력과 숫자가 맞는지부터 확인했다.
 
@@ -21,14 +21,14 @@ image:
 | 저장소 | [kasangyong/gage-rr-msa](https://github.com/kasangyong/gage-rr-msa) |
 | 대시보드 | [Gage R&R 대시보드](https://gage-rr-msa-ka.streamlit.app) |
 
-{% include embed/video.html src='/assets/img/posts/gage-rr/intro.mp4' poster='/assets/img/posts/gage-rr/intro-poster.jpg' title='Gage R&R 소개: 같은 것을 재도 다른 값, 그 흔들림을 날·달·사람별로 나누기까지' %}
+{% include embed/video.html src='/assets/img/posts/gage-rr/intro.mp4' poster='/assets/img/posts/gage-rr/intro-poster.jpg' title='Gage R&R 소개: 같은 것을 재도 다른 값, 그 변동을 날·달·사람별로 나누기까지' %}
 
 ## 1. Define: 무엇을 판정하나
 
 질문은 데이터마다 하나씩이다.
 
 - **NIST:** 저항률 측정 시스템이 웨이퍼 인증에 충분한가? 변동은 어디서 오고, 어느 프로브를 어떻게 보정해야 하나?
-- **초음파:** 영상에서 근두께·단면적·에코 강도를 읽는 측정 시스템이 영상 사이의 차이를 구별하나? 흔들림은 같은 사람 안(반복성)과 사람 사이(재현성) 중 어디서 더 오나?
+- **초음파:** 영상에서 근두께·단면적·에코 강도를 읽는 측정 시스템이 영상 사이의 차이를 구별하나? 변동은 같은 사람 안(반복성)과 사람 사이(재현성) 중 어디서 더 오나?
 
 방법과 판정 기준은 결과를 보기 전에 설계 문서로 커밋했다. NIST 웨이퍼의 실제 규격은 찾지 못해서 100 Ω·cm ± 5%를 **가정**했다. 확인 표준 웨이퍼들이 94~101 Ω·cm에 퍼져 있어서, 이 배치를 받는 규격이라면 이 정도 폭이어야 한다고 봤다. 민감도로 ±1%도 같이 냈다.
 
@@ -94,7 +94,7 @@ FDI가 나쁜 이유는 두 가지가 겹쳐서다. 먼저 부품 변동이 작�
 
 ![FDI 근두께 Gage R&R 6종 그래프](/assets/img/posts/gage-rr/plos_sixpack_worst.png)
 
-논문은 ICC(2,k)가 대부분 0.98 이상이라는 근거로 "여러 평가자 사이에서 신뢰할 수 있다"고 결론지었다. 그런데 ICC(2,k)는 **세 사람 평균값**의 신뢰도다. 현장에서 한 사람이 한 번 재서 쓰는 값의 흔들림은 %연구 변동이 보여 준다. VL·RF 근두께는 ICC가 0.99인데도 %연구 변동이 18~20%, 조건부다. 둘은 다른 질문에 답한다.
+논문은 ICC(2,k)가 대부분 0.98 이상이라는 근거로 "여러 평가자 사이에서 신뢰할 수 있다"고 결론지었다. 그런데 ICC(2,k)는 **세 사람 평균값**의 신뢰도다. 현장에서 한 사람이 한 번 재서 쓰는 값의 산포는 %연구 변동이 보여 준다. VL·RF 근두께는 ICC가 0.99인데도 %연구 변동이 18~20%, 조건부다. 둘은 다른 질문에 답한다.
 
 교호작용을 따로 잡지 못하는 AIAG 평균-범위법(X̄-R)은 9개 연구 모두에서 측정 변동을 ANOVA보다 작게 계산했다. FDI 단면적은 ANOVA로 61.1%(부적합)인데 X̄-R로는 20.1%(조건부)다. 교호작용이 있는 데이터에서 X̄-R만 보면 판정이 실제보다 좋게 나올 수 있다.
 
