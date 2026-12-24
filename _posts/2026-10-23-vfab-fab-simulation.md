@@ -1,5 +1,5 @@
 ---
-title: "[반도체] 반도체 제조 데이터 분석 시스템 VFAB: 이상감지부터 팹 시뮬레이션까지"
+title: "[반도체] VFAB 제조 데이터 분석 시스템: 이상감지부터 팹 시뮬레이션까지"
 date: 2026-10-23 10:30:00 +0900
 categories: [Simulation, DES]
 tags: [simpy, discrete-event-simulation, smt2020, pyscfabsim, semiconductor, dispatching, python]
