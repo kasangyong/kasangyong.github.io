@@ -1,5 +1,5 @@
 ---
-title: "첫 배치에 몰린 손실: 제약 타정 공정 1,005배치로 끝까지 해 본 6시그마 DMAIC"
+title: "[품질] 첫 배치에 몰린 손실: 제약 타정 공정 1,005배치로 끝까지 해 본 6시그마 DMAIC"
 date: 2026-12-22 09:00:00 +0900
 categories: [Data, Quality]
 tags: [six-sigma, dmaic, spc, control-chart, minitab, manufacturing, pharma, quality-control, holdout, power-analysis]

@@ -1,5 +1,5 @@
 ---
-title: "매일 자동으로 쌓이는 공개 데이터셋: 12개 소스 수집 파이프라인"
+title: "[데이터] 매일 자동으로 쌓이는 공개 데이터셋: 12개 소스 수집 파이프라인"
 date: 2026-10-23 10:10:00 +0900
 categories: [Data, Pipeline]
 tags: [python, dagster, github-actions, data-pipeline, backfill, idempotency, pytest]

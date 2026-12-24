@@ -1,5 +1,5 @@
 ---
-title: "무게는 보압이 정한다: 사출 성형 1,000배치로 해 본 DOE와 한 번뿐인 검증"
+title: "[품질] 무게는 보압이 정한다: 사출 성형 1,000배치로 해 본 DOE와 한 번뿐인 검증"
 date: 2026-12-23 09:00:00 +0900
 categories: [Data, Quality]
 tags: [six-sigma, doe, dmaic, anova, response-surface, desirability, injection-molding, minitab, spc, holdout, streamlit]

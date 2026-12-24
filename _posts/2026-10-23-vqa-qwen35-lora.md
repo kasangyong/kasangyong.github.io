@@ -1,5 +1,5 @@
 ---
-title: "사진을 보고 분리배출을 답하는 AI: 작은 모델을 고른 이유"
+title: "[비전] 사진을 보고 분리배출을 답하는 AI: 작은 모델을 고른 이유"
 date: 2026-10-23 11:00:00 +0900
 categories: [AI, Multimodal]
 tags: [vqa, qwen, vlm, lora, qlora, unsloth, bf16, tta]

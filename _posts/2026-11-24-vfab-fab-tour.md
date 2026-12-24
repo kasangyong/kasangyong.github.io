@@ -1,5 +1,5 @@
 ---
-title: "VFAB 팹 투어: 시뮬레이션 결과를 브라우저에서 3D 팹과 관제 화면으로"
+title: "[반도체] VFAB 팹 투어: 시뮬레이션 결과를 브라우저에서 3D 팹과 관제 화면으로"
 date: 2026-11-24 10:00:00 +0900
 categories: [Simulation, Unity]
 tags: [unity, webgl, discrete-event-simulation, smt2020, semiconductor, visualization, dashboard]

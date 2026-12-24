@@ -1,5 +1,5 @@
 ---
-title: "질문 유형에 따라 검색 경로를 고르는 지식그래프 검색, 정말 나아졌나"
+title: "[검색·RAG] 질문 유형에 따라 검색 경로를 고르는 지식그래프 검색, 정말 나아졌나"
 date: 2026-10-23 11:40:00 +0900
 categories: [AI, RAG]
 tags: [knowledge-graph, ontology, neo4j, graphrag, rag, evaluation, mcnemar, permutation-test]

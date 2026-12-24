@@ -1,5 +1,5 @@
 ---
-title: "ICC 0.99인데 조건부: 공개 데이터 두 개로 해 본 Gage R&R"
+title: "[품질] ICC 0.99인데 조건부: 공개 데이터 두 개로 해 본 Gage R&R"
 date: 2026-12-24 09:00:00 +0900
 categories: [Data, Quality]
 tags: [six-sigma, msa, gage-rr, anova, nested-design, measurement-uncertainty, icc, minitab, aiag, streamlit]

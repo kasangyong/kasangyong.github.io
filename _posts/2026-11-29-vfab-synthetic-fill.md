@@ -1,5 +1,5 @@
 ---
-title: "VFAB 고도화: 공개 데이터가 없는 세 칸을 합성으로 채우다"
+title: "[반도체] VFAB 고도화: 공개 데이터가 없는 세 칸을 합성으로 채우다"
 date: 2026-11-29 12:00:00 +0900
 categories: [AI, Computer Vision]
 tags: [blender, synthetic-data, wafer-alignment, camera-calibration, opencv, r2r, apc, ewma, adc, defect-classification, semiconductor]

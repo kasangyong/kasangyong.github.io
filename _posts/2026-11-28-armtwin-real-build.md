@@ -1,5 +1,5 @@
 ---
-title: "armtwin: 웹캠으로 따라 하는 로봇팔을, 실제로 만들 수 있게 설계하기"
+title: "[시뮬레이션] armtwin: 웹캠으로 따라 하는 로봇팔을, 실제로 만들 수 있게 설계하기"
 date: 2026-11-28 12:00:00 +0900
 categories: [Robotics, Simulation]
 tags: [mujoco, mediapipe, build123d, cad, can-bus, dynamixel, watchdog, robot-safety, leap-hand]

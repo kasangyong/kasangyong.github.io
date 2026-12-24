@@ -1,5 +1,5 @@
 ---
-title: "SafeCam Avatar: 카메라 한 대로 보는 공사 현장, 안전모 알림부터 3D 아바타까지"
+title: "[비전] SafeCam Avatar: 카메라 한 대로 보는 공사 현장, 안전모 알림부터 3D 아바타까지"
 date: 2026-11-28 09:00:00 +0900
 categories: [AI, Computer Vision]
 tags: [yolo, object-tracking, pose-estimation, smpl-x, threejs, fastapi, websocket, safety-monitoring]

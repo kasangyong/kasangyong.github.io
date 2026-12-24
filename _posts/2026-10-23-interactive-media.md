@@ -1,5 +1,5 @@
 ---
-title: "손짓과 스크롤로 움직이는 웹 인터랙션 17가지"
+title: "[웹] 손짓과 스크롤로 움직이는 웹 인터랙션 17가지"
 date: 2026-10-23 12:00:00 +0900
 categories: [Web, Graphics]
 tags: [webgl2, glsl, threejs, mediapipe, web-audio, typescript, intersectionobserver]

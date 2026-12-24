@@ -1,5 +1,5 @@
 ---
-title: "글자로 그리는 픽셀아트: 텍스트 포맷 하나로 게임 에셋까지"
+title: "[웹] 글자로 그리는 픽셀아트: 텍스트 포맷 하나로 게임 에셋까지"
 date: 2026-10-23 12:10:00 +0900
 categories: [Graphics, Pixel Art]
 tags: [pixel-art, python, pillow, linter, javascript, canvas, game-dev]

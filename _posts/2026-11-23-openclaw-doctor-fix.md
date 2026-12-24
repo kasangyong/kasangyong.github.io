@@ -1,5 +1,5 @@
 ---
-title: "OpenClaw 기여기: 이전 PR이 놓친 인자 하나"
+title: "[개발] OpenClaw 기여기: 이전 PR이 놓친 인자 하나"
 date: 2026-11-23 10:00:00 +0900
 categories: [Open Source, TypeScript]
 tags: [openclaw, open-source, typescript, vitest, regression-test, bug-fix]

@@ -1,5 +1,5 @@
 ---
-title: "평생곁에: 어르신 송금 사기를 송금 직전에 막는 이상거래 탐지"
+title: "[검색·RAG] 평생곁에: 어르신 송금 사기를 송금 직전에 막는 이상거래 탐지"
 date: 2026-10-25 13:00:00 +0900
 categories: [AI, FDS]
 tags: [fds, anomaly-detection, z-score, fastapi, rag, exaone, ollama, bge-m3]

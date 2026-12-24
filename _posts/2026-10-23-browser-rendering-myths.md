@@ -1,5 +1,5 @@
 ---
-title: "브라우저 렌더링 통념 27개, 직접 재 보니"
+title: "[웹] 브라우저 렌더링 통념 27개, 직접 재 보니"
 date: 2026-10-23 10:20:00 +0900
 categories: [Web, Performance]
 tags: [chrome, cdp, tracing, rendering, compositor, content-visibility, lcp]
