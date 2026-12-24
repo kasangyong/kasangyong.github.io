@@ -4,8 +4,8 @@ date: 2026-12-23 09:00:00 +0900
 categories: [Data, Quality]
 tags: [six-sigma, doe, dmaic, anova, response-surface, desirability, injection-molding, minitab, spc, holdout, streamlit]
 image:
-  path: /assets/img/posts/injection-doe/improve_overlaid_contour.png
-  alt: 보압과 사출 온도 평면에 무게 목표선을 따라 난 좁은 운전 창을 그린 겹친 등고선도
+  path: /assets/img/posts/injection-doe/thumb-poster.jpg
+  alt: 금형이 수지로 차고 샷이 저울에 떨어지는 사출 성형 DOE 소개 애니메이션
 ---
 
 공개된 사출 성형 실험 데이터(PP 부품, 인자 6개, 1,000배치)로 실험계획법(DOE) 중심의 6시그마 과제를 Define부터 Control까지 진행했다. 목표는 세 가지를 함께 만족하는 운전 조건을 찾는 것이었다. 성형이 되고, 무게가 목표에 맞고, 에너지를 적게 쓰는 조건이다. 분석은 Minitab이 하는 순서 그대로 따랐다. 완전 요인 ANOVA, 2차 반응표면, desirability 최적화, 겹친 등고선도 순이다.
@@ -21,6 +21,8 @@ image:
 | 결과 | 주 판정 5개 중 4개 통과 |
 | 저장소 | [kasangyong/injection-molding-doe](https://github.com/kasangyong/injection-molding-doe) |
 | 대시보드 | [사출 성형 DOE 대시보드](https://injection-molding-doe.streamlit.app/) |
+
+{% include embed/video.html src='/assets/img/posts/injection-doe/intro.mp4' poster='/assets/img/posts/injection-doe/intro-poster.jpg' title='사출 성형 DOE 소개: 다이얼 여섯 개 중 저울을 움직이는 것을 찾고, 잠가 둔 배치로 한 번만 확인하기까지' %}
 
 ## 1. Define: 무엇을 맞추나
 
