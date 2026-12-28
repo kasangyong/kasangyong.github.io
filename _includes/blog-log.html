@@ -1,0 +1,90 @@
+{% if jekyll.environment == 'production' %}
+<!--
+  Own analytics: page views, visible time, read depth and how much of each
+  video was really played. Data goes to the blog-log Cloudflare worker.
+  Block comments only: the production build compresses this onto one line.
+-->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const url = 'https://blog-log.kasangyong.workers.dev/e';
+    try {
+      const mine = new URLSearchParams(location.search).get('mine');
+      if (mine === '1') {
+        localStorage.setItem('blog-log-mine', '1');
+        alert('이 브라우저의 방문은 이제 통계에서 빠져요.');
+      }
+      if (mine === '0') localStorage.removeItem('blog-log-mine');
+      if (localStorage.getItem('blog-log-mine')) return;
+    } catch (e) {}
+    if (navigator.webdriver) return;
+
+    const start = () => {
+      const id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('');
+      const body = document.querySelector('article .content');
+      const isPost = location.pathname.startsWith('/posts/') && body;
+      const videos = [...document.querySelectorAll('video:not(.thumb-video)')];
+      const started = new Set();
+      let read = 0;
+      let secs = 0;
+      let active = Date.now();
+      let sent = '';
+
+      const watched = (v) => {
+        let t = 0;
+        for (let i = 0; i < v.played.length; i++) t += v.played.end(i) - v.played.start(i);
+        return t;
+      };
+      const flush = () => {
+        const data = JSON.stringify({
+          id,
+          path: decodeURI(location.pathname),
+          title: document.title.replace(/ \| [^|]*$/, ''),
+          ref: document.referrer,
+          read,
+          secs,
+          videos: videos.filter((v) => started.has(v)).map((v) => ({
+            src: new URL(v.currentSrc).pathname,
+            title: (v.parentElement.querySelector('em') || {}).textContent || '',
+            secs: Math.round(watched(v)),
+            pct: v.duration ? Math.round((watched(v) / v.duration) * 100) : 0
+          }))
+        });
+        if (data === sent) return;
+        sent = data;
+        navigator.sendBeacon(url, data);
+      };
+
+      const touch = () => { active = Date.now(); };
+      ['pointerdown', 'pointermove', 'keydown', 'scroll', 'touchstart'].forEach((n) =>
+        window.addEventListener(n, touch, { passive: true })
+      );
+      if (isPost) {
+        window.addEventListener('scroll', () => {
+          const r = body.getBoundingClientRect();
+          const p = Math.round(((innerHeight - r.top) / r.height) * 100);
+          read = Math.max(read, Math.min(100, p));
+        }, { passive: true });
+      }
+      videos.forEach((v) => {
+        v.addEventListener('play', () => started.add(v));
+        v.addEventListener('ended', flush);
+      });
+
+      /* Time counts only while the tab is visible and the reader was active in
+         the last minute, or a video they started is playing. */
+      let tick = 0;
+      setInterval(() => {
+        if (document.hidden) return;
+        const playing = videos.some((v) => started.has(v) && !v.paused);
+        if (playing || Date.now() - active < 60000) secs++;
+        if (++tick % 30 === 0) flush();
+      }, 1000);
+      document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
+      window.addEventListener('pagehide', flush);
+      flush();
+    };
+    if (document.prerendering) document.addEventListener('prerenderingchange', start, { once: true });
+    else start();
+  });
+</script>
+{% endif %}
